@@ -1,0 +1,1 @@
+# Lavado-secado-y-acabado-de-la-copia
